@@ -1,4 +1,4 @@
-FROM php:8.5.9-cli-alpine
+FROM php:8.5.11-cli-alpine
 
 # install-php-extensions
 ADD https://github.com/mlocati/docker-php-extension-installer/releases/latest/download/install-php-extensions /usr/local/bin/
