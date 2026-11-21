@@ -37,6 +37,11 @@ services:
     container_name: php-helper-85
     <<: *defaults
 
+  php8.6-cli:
+    build: ./.docker/php/8.6/cli
+    container_name: php-helper-86
+    <<: *defaults
+
 networks:
   default:
     name: php-helper-default
