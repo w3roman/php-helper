@@ -1,4 +1,4 @@
-FROM php:8.6.0-cli-alpine
+FROM php:8.6.1-cli-alpine
 
 RUN apk add --no-cache oniguruma-dev \
     && docker-php-ext-install mbstring
